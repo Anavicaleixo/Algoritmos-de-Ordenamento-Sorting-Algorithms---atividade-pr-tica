@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritmos de Ordenação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Algoritmos de Ordenação</h1>
+        <p class="description">Digite uma sequência de números e escolha um algoritmo para ordená-los</p>
+        
+        <div class="input-section">
+            <label for="numberInput">Sequência de números (separados por vírgula):</label>
+            <div class="input-group">
+                <input type="text" id="numberInput" placeholder="Ex: 5,3,8,1,9" value="5,3,8,1,9">
+                <button id="randomBtn">Gerar Aleatório</button>
+            </div>
+        </div>
+        
+        <div class="buttons">
+            <button class="bubble" id="bubbleSortBtn">
+                Executar Bubble Sort
+            </button>
+            <button class="selection" id="selectionSortBtn">
+                Executar Selection Sort
+            </button>
+            <button class="insertion" id="insertionSortBtn">
+                Executar Insertion Sort
+            </button>
+            <button class="merge" id="mergeSortBtn">
+                Executar Merge Sort
+            </button>
+        </div>
+        
+        <div class="results">
+            <div class="result-box original">
+                <h3>Lista Original</h3>
+                <div class="result-content" id="originalList"></div>
+            </div>
+            <div class="result-box sorted">
+                <h3>Resultado Ordenado</h3>
+                <div class="result-content" id="sortedList"></div>
+            </div>
+        </div>
+        
+        <div class="algorithm-info">
+            <h3>Como Funcionam os Algoritmos</h3>
+            <p class="algorithm-desc">
+                <strong>Bubble Sort:</strong> Compara elementos adjacentes e os troca se estiverem na ordem errada.<br>
+                <strong>Selection Sort:</strong> Encontra o menor elemento e o coloca na posição correta.<br>
+                <strong>Insertion Sort:</strong> Constrói a lista ordenada um elemento de cada vez.<br>
+                <strong>Merge Sort:</strong> Divide a lista em partes menores, ordena e depois combina.
+            </p>
+        </div>
+        
+        <div class="footer">
+            Desenvolvido para demonstração de algoritmos de ordenação
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
